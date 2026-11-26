@@ -18,8 +18,10 @@ Here are some ideas to get you started:
 <!-- DAILY:START -->
 _Last updated: November 26, 2026_
 
-**Latest project:** [Sales Eda](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-26-sales-eda) (2026-11-26)
+**Learning journey:** Day 1 of 120  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Sales Eda](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-26-sales-eda) - 2026-11-26
+**Latest:** [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types) (2026-11-26)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 1: [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types)
 <!-- DAILY:END -->
