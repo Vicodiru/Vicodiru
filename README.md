@@ -46,14 +46,13 @@ I'm a software engineer with 3+ years of experience shipping production web appl
 I'm following a structured 120-day curriculum across Python, data analysis, SQL and backend engineering, and I publish every day's work.
 
 <!-- DAILY:START -->
-_Last updated: November 26, 2026_
+_Last updated: November 27, 2026_
 
-**Learning journey:** Day 1 of 120  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
+**Latest project:** [Data Cleaner](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-27-data-cleaner) (2026-11-27)
 
-**Latest:** [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types) (2026-11-26)
-
-**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
-- Day 1: [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types)
+**Recent work**
+- [Data Cleaner](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-27-data-cleaner) - 2026-11-27
+- [Sales Eda](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-26-sales-eda) - 2026-11-26
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
