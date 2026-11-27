@@ -48,11 +48,13 @@ I'm following a structured 120-day curriculum across Python, data analysis, SQL 
 <!-- DAILY:START -->
 _Last updated: November 27, 2026_
 
-**Latest project:** [Data Cleaner](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-27-data-cleaner) (2026-11-27)
+**Learning journey:** Day 2 of 120  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Data Cleaner](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-27-data-cleaner) - 2026-11-27
-- [Sales Eda](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-26-sales-eda) - 2026-11-26
+**Latest:** [Strings and f-Strings](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-002-strings-and-f-strings) (2026-11-27)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 2: [Strings and f-Strings](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-002-strings-and-f-strings)
+- Day 1: [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types)
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
