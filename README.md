@@ -48,13 +48,15 @@ I'm following a structured 120-day curriculum across Python, data analysis, SQL 
 <!-- DAILY:START -->
 _Last updated: November 29, 2026_
 
-**Latest project:** [Rfm Segmentation](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-29-rfm-segmentation) (2026-11-29)
+**Learning journey:** Day 4 of 120  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Rfm Segmentation](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-29-rfm-segmentation) - 2026-11-29
-- [Sql Analytics](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-28-sql-analytics) - 2026-11-28
-- [Data Cleaner](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-27-data-cleaner) - 2026-11-27
-- [Sales Eda](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-26-sales-eda) - 2026-11-26
+**Latest:** [Dicts and Sets](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-004-dicts-and-sets) (2026-11-29)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 4: [Dicts and Sets](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-004-dicts-and-sets)
+- Day 3: [Lists and Slicing](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-003-lists-and-slicing)
+- Day 2: [Strings and f-Strings](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-002-strings-and-f-strings)
+- Day 1: [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types)
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
