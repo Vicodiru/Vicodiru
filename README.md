@@ -46,16 +46,15 @@ I'm a software engineer with 3+ years of experience shipping production web appl
 I'm following a structured 120-day curriculum across Python, data analysis, SQL and backend engineering, and I publish every day's work.
 
 <!-- DAILY:START -->
-_Last updated: November 28, 2026_
+_Last updated: November 29, 2026_
 
-**Learning journey:** Day 3 of 120  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
+**Latest project:** [Rfm Segmentation](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-29-rfm-segmentation) (2026-11-29)
 
-**Latest:** [Lists and Slicing](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-003-lists-and-slicing) (2026-11-28)
-
-**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
-- Day 3: [Lists and Slicing](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-003-lists-and-slicing)
-- Day 2: [Strings and f-Strings](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-002-strings-and-f-strings)
-- Day 1: [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types)
+**Recent work**
+- [Rfm Segmentation](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-29-rfm-segmentation) - 2026-11-29
+- [Sql Analytics](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-28-sql-analytics) - 2026-11-28
+- [Data Cleaner](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-27-data-cleaner) - 2026-11-27
+- [Sales Eda](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-26-sales-eda) - 2026-11-26
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
