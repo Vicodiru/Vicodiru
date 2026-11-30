@@ -48,14 +48,16 @@ I'm following a structured 120-day curriculum across Python, data analysis, SQL 
 <!-- DAILY:START -->
 _Last updated: November 30, 2026_
 
-**Latest project:** [Ab Test Calculator](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-30-ab-test-calculator) (2026-11-30)
+**Learning journey:** Day 5 of 120  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Ab Test Calculator](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-30-ab-test-calculator) - 2026-11-30
-- [Rfm Segmentation](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-29-rfm-segmentation) - 2026-11-29
-- [Sql Analytics](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-28-sql-analytics) - 2026-11-28
-- [Data Cleaner](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-27-data-cleaner) - 2026-11-27
-- [Sales Eda](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-26-sales-eda) - 2026-11-26
+**Latest:** [Control Flow](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-005-control-flow) (2026-11-30)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 5: [Control Flow](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-005-control-flow)
+- Day 4: [Dicts and Sets](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-004-dicts-and-sets)
+- Day 3: [Lists and Slicing](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-003-lists-and-slicing)
+- Day 2: [Strings and f-Strings](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-002-strings-and-f-strings)
+- Day 1: [Variables and Types](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-001-variables-and-types)
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
