@@ -46,18 +46,16 @@ I'm a software engineer with 3+ years of experience shipping production web appl
 I'm following a structured 120-day curriculum across Python, data analysis, SQL and backend engineering, and I publish every day's work.
 
 <!-- DAILY:START -->
-_Last updated: December 02, 2026_
+_Last updated: December 03, 2026_
 
-**Learning journey:** Day 7 of 120  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
+**Latest project:** [Url Shortener](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-03-url-shortener) (2026-12-03)
 
-**Latest:** [Functions and Default Arguments](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-007-functions-and-default-arguments) (2026-12-02)
-
-**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
-- Day 7: [Functions and Default Arguments](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-007-functions-and-default-arguments)
-- Day 6: [Loops and Comprehensions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-006-loops-and-comprehensions)
-- Day 5: [Control Flow](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-005-control-flow)
-- Day 4: [Dicts and Sets](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-004-dicts-and-sets)
-- Day 3: [Lists and Slicing](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-003-lists-and-slicing)
+**Recent work**
+- [Url Shortener](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-03-url-shortener) - 2026-12-03
+- [Todo Api](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-02-todo-api) - 2026-12-02
+- [Ab Test Calculator](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-30-ab-test-calculator) - 2026-11-30
+- [Rfm Segmentation](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-29-rfm-segmentation) - 2026-11-29
+- [Sql Analytics](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-28-sql-analytics) - 2026-11-28
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
