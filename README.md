@@ -46,18 +46,16 @@ I'm a software engineer with 3+ years of experience shipping production web appl
 I'm following a structured 120-day curriculum across Python, data analysis, SQL and backend engineering, and I publish every day's work.
 
 <!-- DAILY:START -->
-_Last updated: December 04, 2026_
+_Last updated: December 05, 2026_
 
-**Learning journey:** Day 9 of 120  ▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
+**Latest project:** [Job Queue Retries](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-05-job-queue-retries) (2026-12-05)
 
-**Latest:** [Error Handling](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-009-error-handling) (2026-12-04)
-
-**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
-- Day 9: [Error Handling](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-009-error-handling)
-- Day 8: [*args and **kwargs](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-008-args-and-kwargs)
-- Day 7: [Functions and Default Arguments](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-007-functions-and-default-arguments)
-- Day 6: [Loops and Comprehensions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-006-loops-and-comprehensions)
-- Day 5: [Control Flow](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-005-control-flow)
+**Recent work**
+- [Job Queue Retries](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-05-job-queue-retries) - 2026-12-05
+- [Rate Limiter](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-04-rate-limiter) - 2026-12-04
+- [Url Shortener](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-03-url-shortener) - 2026-12-03
+- [Todo Api](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-02-todo-api) - 2026-12-02
+- [Ab Test Calculator](https://github.com/Vicodiru/daily-projects/tree/main/2026-11-30-ab-test-calculator) - 2026-11-30
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
