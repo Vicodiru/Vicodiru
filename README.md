@@ -48,14 +48,16 @@ I'm following a structured 120-day curriculum across Python, data analysis, SQL 
 <!-- DAILY:START -->
 _Last updated: December 16, 2026_
 
-**Latest project:** [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) (2026-12-08)
+**Learning journey:** Day 20 of 120  ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) - 2026-12-08
-- [Lru Ttl Cache](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-07-lru-ttl-cache) - 2026-12-07
-- [Etl Pipeline](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-06-etl-pipeline) - 2026-12-06
-- [Job Queue Retries](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-05-job-queue-retries) - 2026-12-05
-- [Rate Limiter](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-04-rate-limiter) - 2026-12-04
+**Latest:** [Regular Expressions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-020-regular-expressions) (2026-12-16)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 20: [Regular Expressions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-020-regular-expressions)
+- Day 19: [Dates and Times](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-019-dates-and-times)
+- Day 18: [itertools](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-018-itertools)
+- Day 17: [Generators](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-017-generators)
+- Day 16: [Decorators](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-016-decorators)
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
