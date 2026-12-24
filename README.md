@@ -46,18 +46,16 @@ I'm a software engineer with 3+ years of experience shipping production web appl
 I'm following a structured 120-day curriculum across Python, data analysis, SQL and backend engineering, and I publish every day's work.
 
 <!-- DAILY:START -->
-_Last updated: December 23, 2026_
+_Last updated: December 24, 2026_
 
-**Learning journey:** Day 27 of 120  ▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
+**Latest project:** [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) (2026-12-08)
 
-**Latest:** [Files and Folders](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-027-files-and-folders) (2026-12-23)
-
-**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
-- Day 27: [Files and Folders](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-027-files-and-folders)
-- Day 26: [Context Managers](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-026-context-managers)
-- Day 25: [Classes and Objects](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-025-classes-and-objects)
-- Day 24: [Unit Testing with unittest](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-024-unit-testing-with-unittest)
-- Day 23: [Type Hints](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-023-type-hints)
+**Recent work**
+- [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) - 2026-12-08
+- [Lru Ttl Cache](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-07-lru-ttl-cache) - 2026-12-07
+- [Etl Pipeline](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-06-etl-pipeline) - 2026-12-06
+- [Job Queue Retries](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-05-job-queue-retries) - 2026-12-05
+- [Rate Limiter](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-04-rate-limiter) - 2026-12-04
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
