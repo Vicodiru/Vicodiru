@@ -48,14 +48,16 @@ I'm following a structured 120-day curriculum across Python, data analysis, SQL 
 <!-- DAILY:START -->
 _Last updated: December 25, 2026_
 
-**Latest project:** [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) (2026-12-08)
+**Learning journey:** Day 29 of 120  ▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) - 2026-12-08
-- [Lru Ttl Cache](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-07-lru-ttl-cache) - 2026-12-07
-- [Etl Pipeline](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-06-etl-pipeline) - 2026-12-06
-- [Job Queue Retries](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-05-job-queue-retries) - 2026-12-05
-- [Rate Limiter](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-04-rate-limiter) - 2026-12-04
+**Latest:** [Recursion and Memoization](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-029-recursion-and-memoization) (2026-12-25)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 29: [Recursion and Memoization](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-029-recursion-and-memoization)
+- Day 28: [Sorting with key Functions](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-028-sorting-with-key-functions)
+- Day 27: [Files and Folders](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-027-files-and-folders)
+- Day 26: [Context Managers](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-026-context-managers)
+- Day 25: [Classes and Objects](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-025-classes-and-objects)
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
