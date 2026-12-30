@@ -48,14 +48,16 @@ I'm following a structured 120-day curriculum across Python, data analysis, SQL 
 <!-- DAILY:START -->
 _Last updated: December 30, 2026_
 
-**Latest project:** [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) (2026-12-08)
+**Learning journey:** Day 34 of 120  ▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) - 2026-12-08
-- [Lru Ttl Cache](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-07-lru-ttl-cache) - 2026-12-07
-- [Etl Pipeline](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-06-etl-pipeline) - 2026-12-06
-- [Job Queue Retries](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-05-job-queue-retries) - 2026-12-05
-- [Rate Limiter](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-04-rate-limiter) - 2026-12-04
+**Latest:** [Filtering Rows](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-034-filtering-rows) (2026-12-30)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 34: [Filtering Rows](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-034-filtering-rows)
+- Day 33: [Selecting with loc and iloc](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-033-selecting-with-loc-and-iloc)
+- Day 32: [Reading CSV with pandas](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-032-reading-csv-with-pandas)
+- Day 31: [DataFrame Basics](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-031-dataframe-basics)
+- Day 30: [Project: Access Log Analyzer](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-030-project-access-log-analyzer)
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
