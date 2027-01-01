@@ -48,14 +48,16 @@ I'm following a structured 120-day curriculum across Python, data analysis, SQL 
 <!-- DAILY:START -->
 _Last updated: January 01, 2027_
 
-**Latest project:** [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) (2026-12-08)
+**Learning journey:** Day 36 of 120  ▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱
 
-**Recent work**
-- [Log Analyzer](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-08-log-analyzer) - 2026-12-08
-- [Lru Ttl Cache](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-07-lru-ttl-cache) - 2026-12-07
-- [Etl Pipeline](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-06-etl-pipeline) - 2026-12-06
-- [Job Queue Retries](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-05-job-queue-retries) - 2026-12-05
-- [Rate Limiter](https://github.com/Vicodiru/daily-projects/tree/main/2026-12-04-rate-limiter) - 2026-12-04
+**Latest:** [Data Types and Conversion](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-036-data-types-and-conversion) (2027-01-01)
+
+**Recent days** ([full course](https://github.com/Vicodiru/120-days-data-backend))
+- Day 36: [Data Types and Conversion](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-036-data-types-and-conversion)
+- Day 35: [Handling Missing Values](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-035-handling-missing-values)
+- Day 34: [Filtering Rows](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-034-filtering-rows)
+- Day 33: [Selecting with loc and iloc](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-033-selecting-with-loc-and-iloc)
+- Day 32: [Reading CSV with pandas](https://github.com/Vicodiru/120-days-data-backend/tree/main/day-032-reading-csv-with-pandas)
 <!-- DAILY:END -->
 
 ## 🎓 Education & Credentials
